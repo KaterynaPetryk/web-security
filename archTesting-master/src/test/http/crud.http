@@ -1,0 +1,36 @@
+### GET ALL BOOKS
+GET http://localhost:8080/api/v1/books
+
+###
+
+### GET ONE BOOK
+GET http://localhost:8080/api/v1/books/1
+
+###
+
+### DELETE ONE BOOK
+DELETE http://localhost:8080/api/v1/books/3
+
+###
+
+### CREATE ONE BOOK (BookModel)
+POST http://localhost:8080/api/v1/books
+Content-Type: application/json
+
+{
+  "title": "New Book2",
+  "description": "Some description"
+}
+
+###
+
+### UPDATE ONE BOOK (BookModel)
+PUT http://localhost:8080/api/v1/books/2
+Content-Type: application/json
+
+{
+  "title": "Updated Book",
+  "description": "Updated description"
+}
+
+###
